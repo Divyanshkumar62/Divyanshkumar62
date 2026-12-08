@@ -1,74 +1,42 @@
-# Divyansh Kumar
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vcenter=true&width=650&lines=Backend+%26+Reliability+Engineer;High-Throughput+Distributed+Systems;TypeScript+%E2%80%A2+Java+%E2%80%A2+Docker+%E2%80%A2+SQL;Deterministic+Concurrency+%26+Resilient+APIs)](https://git.io/typing-svg)
-
 <p align="center">
-  <strong>Specializing in high-throughput distributed architectures, deterministic concurrency control, and zero-downtime database migrations.</strong>
+  <img src="assets/header.svg" alt="Divyansh Kumar, backend engineer: Java, Spring Boot, Node.js, PostgreSQL" width="100%" />
 </p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Divyansh_Kumar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/divyansh-1-kumar/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-10B981?style=for-the-badge&logo=vercel)](https://divyansh-kumar-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Divyanshkumar62-181717?style=for-the-badge&logo=github)](https://github.com/Divyanshkumar62)
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art developer at a desk (animation by kirokaze)" width="100%" />
+</p>
 
-</div>
+## About Me
 
----
+- 💼 **Work:** backend services in Java and Spring Boot, and the tests that keep them honest
+- 🔨 **Building:** [Ledgerline](https://github.com/Divyanshkumar62/ledgerline), a double-entry ledger that stays correct under retries and concurrency
+- 🌱 **Open source:** fixes in Kroxylicious, Spring Cloud and WireMock
+- ⚙️ **Stack:** Java · Spring Boot · Node.js · PostgreSQL · Docker
 
-### Engineering Focus & Architecture Principles
+## The city I built this year
 
-I build backend services, developer tooling, and automated testing engines. My focus centers on system correctness, deterministic concurrency control, zero-downtime database migrations, and clean domain isolation.
+<p align="center">
+  <img src="assets/city.svg" alt="Contribution city: each building is a day of the last year, taller means more contributions" width="100%" />
+</p>
 
-* **Distributed Systems & High-Throughput Backends:** Designing idempotent APIs, event pipelines, and service boundaries in TypeScript, Java, and Go.
-* **Concurrency & Reliability:** Preventing race conditions, managing distributed locks, handling thread pool saturation, and ensuring graceful degradation under traffic spikes.
-* **Data Storage & Query Optimization:** Schema design, foreign key constraints, connection pool sizing, and query execution planning across PostgreSQL, MySQL, and Redis.
-* **Developer CLI & Internal Automation:** Cross-platform tooling, test automation harnesses, and Chrome DevTools Protocol (CDP) session orchestration.
+<p align="center"><sub>Every building is a day; taller means more contributions.</sub></p>
 
----
+## Population
 
-### Flagship Systems & Open Source Projects
+<p align="center">
+  <img src="assets/signal.svg" alt="Profile signal: contributions, open-source PRs, repos and stars" width="100%" />
+</p>
 
-| System | Stack | Core Architecture & Engineering Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| [**ledgerline**](https://github.com/Divyanshkumar62/ledgerline) | Java 21, Spring Boot 3, PostgreSQL 16, Kafka, Docker | Double-entry financial ledger service engineered for deterministic concurrency control, idempotency, and auditability under high load and failure modes. | [Code](https://github.com/Divyanshkumar62/ledgerline) |
-| [**project-pilot**](https://github.com/Divyanshkumar62/project-pilot) | React, Node.js, Express, MongoDB | Full-stack project management web application for agile sprint planning and task dependency tracking. | [Code](https://github.com/Divyanshkumar62/project-pilot) |
-| [**cmd-mentor**](https://github.com/Divyanshkumar62/cmd-mentor) | TypeScript, Node.js, Vitest, Tsup | Offline-first terminal command reference and interactive learning assistant with execution safety boundaries. | [Code](https://github.com/Divyanshkumar62/cmd-mentor) |
-| [**pulse**](https://github.com/Divyanshkumar62/pulse) | Rust (Tauri), TypeScript, Vite | Cross-platform desktop telemetry and service health monitor with low-overhead heartbeat polling. | [Code](https://github.com/Divyanshkumar62/pulse) |
-| [**uptime**](https://github.com/Divyanshkumar62/uptime) | Rust (Tokio), React, Docker | Multi-protocol uptime monitoring engine running concurrent health probes over HTTP, TCP, DNS, MySQL, Redis, and Docker. | [Code](https://github.com/Divyanshkumar62/uptime) |
+## Landmarks
 
----
+<!-- landmarks:start -->
+<p align="center"><img src="assets/landmarks-head.svg" alt="Projects" width="100%" align="top" /><a href="https://github.com/Divyanshkumar62/ledgerline"><img src="assets/landmarks-1.svg" alt="ledgerline" width="50%" align="top" /></a><a href="https://github.com/Divyanshkumar62/project-pilot"><img src="assets/landmarks-2.svg" alt="project-pilot" width="50%" align="top" /></a><a href="https://github.com/Divyanshkumar62/pulse"><img src="assets/landmarks-3.svg" alt="pulse" width="50%" align="top" /></a><a href="https://github.com/Divyanshkumar62/cmd-mentor"><img src="assets/landmarks-4.svg" alt="cmd-mentor" width="50%" align="top" /></a></p>
+<!-- landmarks:end -->
 
-### Production Tech Stack
+## Visit
 
-<div align="center">
-
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Java, SQL, Rust, Go, Python |
-| **Backend & Frameworks** | Node.js, Express, Spring Boot, REST APIs, WebSockets, Fastify |
-| **Databases & Caching** | PostgreSQL, MySQL, Redis, Valkey, MongoDB |
-| **Reliability & Testing** | Vitest, Jest, Playwright, Supertest, TDD, Load Testing |
-| **DevOps & Infrastructure** | Docker, Docker Compose, Linux, GitHub Actions, Nginx, Vercel |
-
-</div>
-
----
-
-### Activity & Live Telemetry
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=Divyanshkumar62&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Divyanshkumar62&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Divyanshkumar62&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="60%" />
-
-</div>
-
+<p align="center">
+  <a href="https://github.com/Divyanshkumar62"><img src="assets/btn-github.svg" alt="GitHub: @Divyanshkumar62" height="64" /></a>
+  <a href="https://www.linkedin.com/in/divyansh-1-kumar/"><img src="assets/btn-linkedin.svg" alt="LinkedIn: divyansh-1-kumar" height="64" /></a>
+  <a href="https://divyansh-kumar-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio: divyansh-kumar-portfolio" height="64" /></a>
+</p>
